@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>عيد ميلاد</title>
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: "Tahoma", sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* العنوان */
+        h1 {
+            font-size: 60px;
+            margin-top: 30px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { color: red; text-shadow: 0 0 10px red; }
+            to   { color: black; text-shadow: 0 0 20px black; }
+        }
+
+        /* الحاوية للصورة والفيديو */
+        .media-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px; /* مسافة بين الصورة والفيديو */
+            margin-top: 50px;
+        }
+
+        /* الصورة */
+        img {
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px #cc0066;
+            animation: bounce 3s infinite;
+        }
+
+        @keyframes bounce {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-25px); }
+            100% { transform: translateY(0); }
+        }
+
+        /* الفيديو */
+        video {
+            width: 400px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px #660033;
+            animation: pulse 3s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { transform: scale(1); box-shadow: 0 0 10px #660033; }
+            to   { transform: scale(1.05); box-shadow: 0 0 25px #cc0066; }
+        }
+
+        /* الرسالة */
+        p {
+            margin-top: 30px;
+            font-size: 28px;
+            color: #660033;
+            animation: fadeIn 4s forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <h1>احلى ويب لصاحبي  🎂🎉</h1>
+
+    <!-- الصورة والفيديو جنب بعض -->
+    <div class="media-container">
+        <img src="channels4_profile.jpg" alt="صورة عيد ميلاد">
+        <video src="legend simon - soon (@_.5574).mp4" controls></video>
+    </div>
+
+    <!-- الرسالة -->
+    <p>عيد ميلاد سعيد ياجبرا لعقوبة ل 100 سنة ان شاء الله  🎁✨</p>
+</body>
+</html>
